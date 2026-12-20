@@ -1,6 +1,5 @@
-# Cruisine Restaurant SITE: [Visit Here](https://cruisinerestaurant.netlify.app/)
-
-A single page responsive site for a Cruisine Restaurant. Design taken from the picture/wireframe provided below. All the layout is completed using floats or inline-block and without using css grid or flexbox. The site is available online for visit [here](https://cruisinerestaurant.netlify.app/)
+# Cruisine Restaurant SITE: [Visit Here](https://alamicrodev.github.io/Cruisine-Restaurant-Site/)
+A single page responsive site for a Cruisine Restaurant. Design taken from the picture/wireframe provided below. All the layout is completed using floats or inline-block and without using css grid or flexbox. The site is available online for visit [here](https://alamicrodev.github.io/Cruisine-Restaurant-Site/)
 
 
 ### Purpose:
